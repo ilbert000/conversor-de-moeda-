@@ -24,7 +24,7 @@ async function converter() {
   const taxa = await buscarTaxa(moedaOrigem, moedaDestino);
 
   if (!taxa) {
-    resposta.innerHTML = "❌ Erro ao obter cotação.";
+    resposta.innerHTML = " Erro ao obter cotação.";
     return;
   }
 
